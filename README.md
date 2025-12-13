@@ -1,6 +1,6 @@
-PicoProject
+## PicoProject
 
-Firmware and server project built around the Raspberry Pi Pico / Pico W.
+*Firmware and server project built around the Raspberry Pi Pico / Pico W.*
 This project uses the Raspberry Pi Pico SDK for firmware development and a Python-based server for communication and control.
 
 Project Structure
