@@ -2,8 +2,9 @@
 
 *Firmware and server project built around the Raspberry Pi Pico / Pico W.*
 This project uses the Raspberry Pi Pico SDK for firmware development and a Python-based server for communication and control.
+----
 
-Project Structure
+###Project Structure
 picoproject/
 ├─ firmware/
 │  ├─ build/                 # Generated build files (CMake + Ninja)
@@ -14,17 +15,18 @@ picoproject/
 │  └─ ...                    # Additional server files
 │
 └─ README.md
+---
 
-Prerequisites
-Firmware (Windows)
+###Prerequisites
+-**Firmware (Windows)**
 
-Raspberry Pi Pico SDK
+-**Raspberry Pi Pico SDK**
 
-CMake
+-**CMake**
 
-Ninja
+-**Ninja**
 
-ARM GCC Toolchain (arm-none-eabi-gcc)
+-**ARM GCC Toolchain (arm-none-eabi-gcc)**
 
 USB cable with data support
 
