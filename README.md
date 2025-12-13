@@ -1,12 +1,5 @@
 
 
-Folder highlights
-Pico C/C++ firmware (main.c) and a Flask Python server (server.py) implement a bio lab station logic featuring state machine control, ADC reading, and serial comms to manage puzzles.
-
-Below is a GitHub-ready `README.md` you can copy-paste (I included your exact setup commands, plus the extra stuff that usually matters: prerequisites, folder structure, flashing, troubleshooting, and Windows notes).
-
----
-
 # PicoProject
 
 Firmware + server project for a Raspberry Pi Pico/Pico W setup.
@@ -109,43 +102,6 @@ If you don’t have `requirements.txt` yet, create one later (recommended).
    "C:\ProgramData\anaconda3\python.exe" server.py
    ```
 
-## Troubleshooting
 
-### `ninja: command not found`
 
-* Install Ninja and ensure it’s on PATH, or use the full path to `ninja.exe`.
 
-### `arm-none-eabi-gcc` not found / link errors
-
-* ARM toolchain not installed or not in PATH.
-
-### Pico not detected / no `RPI-RP2` drive
-
-* Try another cable (some cables are power-only).
-* Try another USB port.
-* Hold **BOOTSEL** before plugging in.
-
-### Python server fails with `ModuleNotFoundError`
-
-* Install missing packages:
-
-  ```bat
-  "C:\ProgramData\anaconda3\python.exe" -m pip install <package-name>
-  ```
-* Or create `requirements.txt` and install from it.
-
-## Nice-to-have (recommended for GitHub)
-
-Add these files:
-
-* `.gitignore` (ignore `firmware/build/`, `__pycache__/`, `.env`, etc.)
-* `requirements.txt` for server dependencies
-* A short “Configuration” section if you use ports, COM devices, or environment variables
-
-## License
-
-Add your license here (MIT / Apache-2.0 / etc.).
-
----
-
-If you paste your `server.py` imports (top ~30 lines) and tell me what firmware output file name you get after `ninja`, I’ll tailor the README with the exact dependencies + the exact `.uf2` path/name.
